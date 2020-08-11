@@ -7,3 +7,5 @@ Consists of four different Learning Algorithm
 2- Simple Linear Regression
 3- Naive Bayes
 4- Multiple Linear Regression
+
+For the sample project click [here](https://github.com/Godot-Machine-Learning/Godot_MachineLearningSampleProject)
